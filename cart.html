@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sholey</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sholey</h1>
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="cart.html">Cart (<span id="cartcount">0</span>)</a></li>
+                <li><a href="account.html" class="active">Account</a></li>
+
+
+            </ul>
+        </nav>
+    </header>
+
+    <section class="cart">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+
+        <h3 id="cart-total">Total= $0</h3>
+        <button id="clear-cart">Clear Cart</button>
+
+    </section>
+<footer>
+        <p>© Sholey Cuan Selalu | All Rughts Reserved</p>
+    </footer>
+
+    <script src="cart.js"></script>
+    
+</body>
+</html>
